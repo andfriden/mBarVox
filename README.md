@@ -1,19 +1,19 @@
-# MacRadio
+# mBarVox
 
 **A minimalist radio player for macOS that lives right in the Menu Bar.**
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-  <a href="https://github.com/andfriden/MacRadio/releases/latest"><img src="https://img.shields.io/github/v/release/andfriden/MacRadio?label=latest%20release" alt="Latest release"></a>
+  <a href="https://github.com/andfriden/mBarVox/releases/latest"><img src="https://img.shields.io/github/v/release/andfriden/mBarVox?label=latest%20release" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/platform-macOS-blue.svg" alt="Platform: macOS">
 </p>
 
 **🇬🇧 English** · [🇷🇺 Русский](#russian)
 
-**Latest release:** [MacRadio v1.1](https://github.com/andfriden/MacRadio/releases/tag/v1.1) · [Download DMG](https://github.com/andfriden/MacRadio/releases/download/v1.1/MacRadio-v1.1.dmg)
+**Latest release:** [mBarVox v1.1](https://github.com/andfriden/mBarVox/releases/tag/v1.1) · [Download DMG](https://github.com/andfriden/mBarVox/releases/download/v1.1/MacRadio-v1.1.dmg)
 
 <p align="center">
-  <img src="screenshots/macradio-compact.png" width="346" alt="MacRadio menu bar player in Compact layout">
+  <img src="screenshots/macradio-compact.png" width="346" alt="mBarVox menu bar player in Compact layout">
 </p>
 
 ---
@@ -22,7 +22,7 @@
 
 ## 🇬🇧 English
 
-MacRadio is a native radio player for macOS, designed to let you listen to internet radio without keeping a large player window open.
+mBarVox is a native radio player for macOS, designed to let you listen to internet radio without keeping a large player window open.
 
 The main interaction happens through a compact Menu Bar Player with quick access to playback, volume, track information, and stations.
 
@@ -54,7 +54,7 @@ The main interaction happens through a compact Menu Bar Player with quick access
 
 ### ICY Metadata
 
-MacRadio supports ICY Metadata from compatible radio streams.
+mBarVox supports ICY Metadata from compatible radio streams.
 
 When available, the player can display:
 
@@ -64,11 +64,11 @@ When available, the player can display:
 
 Metadata availability and accuracy depend on the radio station and its streaming server.
 
-Not every station provides ICY Metadata. Some streams provide incomplete information or update metadata incorrectly. In these cases, MacRadio continues playback normally, but artist or track information may be missing or inaccurate.
+Not every station provides ICY Metadata. Some streams provide incomplete information or update metadata incorrectly. In these cases, mBarVox continues playback normally, but artist or track information may be missing or inaccurate.
 
 ### User Stations
 
-MacRadio allows you to add, edit, and delete your own radio stations.
+mBarVox allows you to add, edit, and delete your own radio stations.
 
 Required fields:
 
@@ -77,7 +77,7 @@ Required fields:
 
 The action button stays disabled while the station name or stream URL is empty or invalid. Genre, description, website URL, and logo URL are optional.
 
-This makes it possible to use radio streams that are not included in the built-in MacRadio station library.
+This makes it possible to use radio streams that are not included in the built-in mBarVox station library.
 
 ### Requirements
 
@@ -88,19 +88,19 @@ This makes it possible to use radio streams that are not included in the built-i
 
 ### Installation
 
-1. Download [MacRadio-v1.1.dmg](https://github.com/andfriden/MacRadio/releases/download/v1.1/MacRadio-v1.1.dmg) from the [latest release](https://github.com/andfriden/MacRadio/releases/tag/v1.1).
+1. Download [MacRadio-v1.1.dmg](https://github.com/andfriden/mBarVox/releases/download/v1.1/MacRadio-v1.1.dmg) from the [latest release](https://github.com/andfriden/mBarVox/releases/tag/v1.1).
 2. Open the DMG and drag **MacRadio.app** to the **Applications** folder.
-3. Launch MacRadio from Applications or Launchpad — the app runs as a Menu Bar icon and does not appear in the Dock.
+3. Launch mBarVox from Applications or Launchpad — the app runs as a Menu Bar icon and does not appear in the Dock.
 4. If macOS warns that the app is from an unidentified developer, open **System Settings → Privacy & Security** and click **Open Anyway**, then confirm the launch.
-5. Click the MacRadio icon in the Menu Bar to open the player. You can change the Classic/Compact layout and other options in **Settings**.
+5. Click the mBarVox icon in the Menu Bar to open the player. You can change the Classic/Compact layout and other options in **Settings**.
 
 ### Building from Source
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/andfriden/MacRadio.git
-cd MacRadio
+git clone https://github.com/andfriden/mBarVox.git
+cd mBarVox
 ```
 
 Open the project in Xcode:
@@ -144,7 +144,7 @@ The project is built with SwiftUI and AVFoundation and follows a modular structu
 
 ### Roadmap
 
-MacRadio is actively developed.
+mBarVox is actively developed.
 
 Planned improvements include:
 
@@ -155,15 +155,15 @@ Planned improvements include:
 
 ### Support the Project
 
-If you would like to support MacRadio development, you can use the QR code below.
+If you would like to support mBarVox development, you can use the QR code below.
 
 <p align="center">
-  <img src="screenshots/macradio-support-qr.png" width="180" alt="Support MacRadio QR code">
+  <img src="screenshots/macradio-support-qr.png" width="180" alt="Support mBarVox QR code">
 </p>
 
 ### License
 
-MacRadio is open-source software released under the [MIT License](LICENSE).
+mBarVox is open-source software released under the [MIT License](LICENSE).
 
 Copyright © 2026 Anders Friden.
 
@@ -173,11 +173,11 @@ Copyright © 2026 Anders Friden.
 
 ## 🇷🇺 Русский
 
-MacRadio — нативный радиоплеер для macOS, созданный для прослушивания интернет-радио без отдельного большого окна.
+mBarVox — нативный радиоплеер для macOS, созданный для прослушивания интернет-радио без отдельного большого окна.
 
 Основное взаимодействие происходит через компактный Menu Bar Player с быстрым доступом к воспроизведению, громкости, информации о треке и радиостанциям.
 
-**Последний релиз:** [MacRadio v1.1](https://github.com/andfriden/MacRadio/releases/tag/v1.1) · [Скачать DMG](https://github.com/andfriden/MacRadio/releases/download/v1.1/MacRadio-v1.1.dmg)
+**Последний релиз:** [mBarVox v1.1](https://github.com/andfriden/mBarVox/releases/tag/v1.1) · [Скачать DMG](https://github.com/andfriden/mBarVox/releases/download/v1.1/MacRadio-v1.1.dmg)
 
 ### Возможности
 
@@ -207,7 +207,7 @@ MacRadio — нативный радиоплеер для macOS, созданн�
 
 ### ICY Metadata
 
-MacRadio поддерживает ICY Metadata для совместимых радиопотоков.
+mBarVox поддерживает ICY Metadata для совместимых радиопотоков.
 
 Когда поток предоставляет корректные метаданные, плеер может отображать:
 
@@ -217,11 +217,11 @@ MacRadio поддерживает ICY Metadata для совместимых р�
 
 Доступность и корректность метаданных зависят от радиостанции и её streaming-сервера.
 
-Не все станции предоставляют ICY Metadata. Некоторые потоки передают неполные данные или обновляют их некорректно. В таких случаях MacRadio продолжает воспроизведение, но информация об исполнителе или текущем треке может отсутствовать или отображаться некорректно.
+Не все станции предоставляют ICY Metadata. Некоторые потоки передают неполные данные или обновляют их некорректно. В таких случаях mBarVox продолжает воспроизведение, но информация об исполнителе или текущем треке может отсутствовать или отображаться некорректно.
 
 ### Пользовательские станции
 
-MacRadio позволяет добавлять, редактировать и удалять собственные радиостанции.
+mBarVox позволяет добавлять, редактировать и удалять собственные радиостанции.
 
 Обязательные поля:
 
@@ -230,7 +230,7 @@ MacRadio позволяет добавлять, редактировать и у
 
 Кнопка добавления или сохранения неактивна, пока название станции или URL потока пустые или некорректные. Жанр, описание, сайт и логотип станции являются необязательными.
 
-Это позволяет использовать радиопотоки, которых нет во встроенной библиотеке MacRadio.
+Это позволяет использовать радиопотоки, которых нет во встроенной библиотеке mBarVox.
 
 ### Требования
 
@@ -241,19 +241,19 @@ MacRadio позволяет добавлять, редактировать и у
 
 ### Установка
 
-1. Скачайте [MacRadio-v1.1.dmg](https://github.com/andfriden/MacRadio/releases/download/v1.1/MacRadio-v1.1.dmg) из [последнего релиза](https://github.com/andfriden/MacRadio/releases/tag/v1.1).
+1. Скачайте [MacRadio-v1.1.dmg](https://github.com/andfriden/mBarVox/releases/download/v1.1/MacRadio-v1.1.dmg) из [последнего релиза](https://github.com/andfriden/mBarVox/releases/tag/v1.1).
 2. Откройте DMG и перетащите **MacRadio.app** в папку **Applications**.
-3. Запустите MacRadio из Applications или Launchpad — приложение работает как значок в строке меню (Menu Bar) и не отображается в Dock.
+3. Запустите mBarVox из Applications или Launchpad — приложение работает как значок в строке меню (Menu Bar) и не отображается в Dock.
 4. Если macOS предупредит, что приложение от неизвестного разработчика, откройте **System Settings → Privacy & Security** и нажмите **Open Anyway**, затем подтвердите запуск.
-5. Нажмите на значок MacRadio в строке меню, чтобы открыть плеер. Раскладку Classic/Compact и остальные параметры можно изменить в разделе **Settings**.
+5. Нажмите на значок mBarVox в строке меню, чтобы открыть плеер. Раскладку Classic/Compact и остальные параметры можно изменить в разделе **Settings**.
 
 ### Сборка из исходного кода
 
 Клонируйте репозиторий:
 
 ```bash
-git clone https://github.com/andfriden/MacRadio.git
-cd MacRadio
+git clone https://github.com/andfriden/mBarVox.git
+cd mBarVox
 ```
 
 Откройте проект в Xcode:
@@ -297,7 +297,7 @@ xcodebuild -project MacRadio.xcodeproj -scheme MacRadio -destination 'platform=m
 
 ### Roadmap
 
-MacRadio активно развивается.
+mBarVox активно развивается.
 
 Планируемые улучшения:
 
@@ -308,15 +308,15 @@ MacRadio активно развивается.
 
 ### Поддержка проекта
 
-Если вы хотите поддержать развитие MacRadio, можете воспользоваться QR-кодом ниже.
+Если вы хотите поддержать развитие mBarVox, можете воспользоваться QR-кодом ниже.
 
 <p align="center">
-  <img src="screenshots/macradio-support-qr.png" width="180" alt="QR-код для поддержки MacRadio">
+  <img src="screenshots/macradio-support-qr.png" width="180" alt="QR-код для поддержки mBarVox">
 </p>
 
 ### Лицензия
 
-MacRadio распространяется как открытое ПО по [лицензии MIT](LICENSE).
+mBarVox распространяется как открытое ПО по [лицензии MIT](LICENSE).
 
 Copyright © 2026 Anders Friden.
 
